@@ -1,1 +1,1 @@
-# 20-days-of-CRT
+# College-CRT
